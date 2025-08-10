@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="my_loans_title">Mis Préstamos - Biblioteca</title>
+    <link rel="stylesheet" href="../assets/css/user.css">
+    <script src="../assets/js/i18n.js"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <h2 data-translate="library_name">Biblioteca</h2>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html" data-translate="dashboard">Dashboard</a></li>
+                <li><a href="catalog.html" data-translate="catalog">Catálogo</a></li>
+                <li><a href="myloans.html" class="active" data-translate="my_loans">Mis Préstamos</a></li>
+                <li><a href="#" id="logout" data-translate="logout">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="main-content">
+        <header>
+            <h1 data-translate="my_loans">Mis Préstamos</h1>
+            <div class="language-switcher">
+                <label for="language-select" data-translate="language">Language</label>
+                <select id="language-select" onchange="setLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </header>
+        <main id="myloans-root"></main>
+    </div>
+
+    <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="../assets/js/user.js"></script>
+</body>
+</html>
